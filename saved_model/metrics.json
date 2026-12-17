@@ -1,0 +1,188 @@
+{
+  "architecture": "Bidirectional LSTM (Bi-LSTM)",
+  "framework": "Pure NumPy Deep Learning (Custom BPTT + Adam)",
+  "embedding_dim": 40,
+  "hidden_dim_per_dir": 40,
+  "vocab_size": 1803,
+  "max_seq_len": 36,
+  "dataset": {
+    "raw_rows": 1000,
+    "clean_rows": 798,
+    "negative_rows": 451,
+    "positive_rows": 347,
+    "ambiguous_dropped": 4,
+    "train_rows": 542,
+    "val_rows": 96,
+    "test_rows": 160
+  },
+  "confusion_matrix": {
+    "tn": 82,
+    "fp": 8,
+    "fn": 7,
+    "tp": 63
+  },
+  "metrics": {
+    "accuracy": 90.62,
+    "precision_negative": 92.13,
+    "recall_negative": 91.11,
+    "f1_negative": 91.62,
+    "precision_positive": 88.73,
+    "recall_positive": 90.0,
+    "f1_positive": 89.36,
+    "precision_weighted": 90.65,
+    "recall_weighted": 90.62,
+    "f1_weighted": 90.63
+  },
+  "history": {
+    "train_loss": [
+      0.6641,
+      0.5404,
+      0.3692,
+      0.2835,
+      0.25,
+      0.2401,
+      0.2141,
+      0.2067,
+      0.1958,
+      0.1898,
+      0.1855
+    ],
+    "train_acc": [
+      0.6125,
+      0.917,
+      0.9483,
+      0.9631,
+      0.9539,
+      0.976,
+      0.976,
+      0.976,
+      0.9779,
+      0.9797,
+      0.9889
+    ],
+    "val_loss": [
+      0.618,
+      0.4428,
+      0.4411,
+      0.361,
+      0.4696,
+      0.3487,
+      0.3386,
+      0.3512,
+      0.3938,
+      0.4063,
+      0.45
+    ],
+    "val_acc": [
+      0.625,
+      0.8229,
+      0.7812,
+      0.8333,
+      0.7708,
+      0.8542,
+      0.8333,
+      0.8229,
+      0.8229,
+      0.8021,
+      0.7812
+    ]
+  },
+  "sample_test_predictions": [
+    {
+      "clean_text": "semoga di disetujui",
+      "actual": "Positive",
+      "predicted": "Positive",
+      "prob_positive": 88.77,
+      "prob_negative": 11.23,
+      "correct": true
+    },
+    {
+      "clean_text": "satu kata jangan pernah pinjam di aplikasi ini terorrnya sampe pake bahasa hewan keluar",
+      "actual": "Negative",
+      "predicted": "Negative",
+      "prob_positive": 3.76,
+      "prob_negative": 96.24,
+      "correct": true
+    },
+    {
+      "clean_text": "aplikasi paling buruk",
+      "actual": "Negative",
+      "predicted": "Negative",
+      "prob_positive": 15.08,
+      "prob_negative": 84.92,
+      "correct": true
+    },
+    {
+      "clean_text": "coba",
+      "actual": "Positive",
+      "predicted": "Positive",
+      "prob_positive": 76.17,
+      "prob_negative": 23.83,
+      "correct": true
+    },
+    {
+      "clean_text": "aplikasi nya sanggat mudah tidak sulit jos pokok nya moga pegajuan di disetujui",
+      "actual": "Positive",
+      "predicted": "Positive",
+      "prob_positive": 93.64,
+      "prob_negative": 6.36,
+      "correct": true
+    },
+    {
+      "clean_text": "bunganya tinggi sekali",
+      "actual": "Negative",
+      "predicted": "Negative",
+      "prob_positive": 33.08,
+      "prob_negative": 66.92,
+      "correct": true
+    },
+    {
+      "clean_text": "masi di coba mudah mudahan di disetujui",
+      "actual": "Positive",
+      "predicted": "Positive",
+      "prob_positive": 86.96,
+      "prob_negative": 13.04,
+      "correct": true
+    },
+    {
+      "clean_text": "bintang 1 dlu kalau d disetujui baru 5 bintang tidak d disetujui jadi bintang 1",
+      "actual": "Negative",
+      "predicted": "Negative",
+      "prob_positive": 1.32,
+      "prob_negative": 98.68,
+      "correct": true
+    },
+    {
+      "clean_text": "busuk di tolak mulu tapi krunya telpon suruh utang",
+      "actual": "Negative",
+      "predicted": "Negative",
+      "prob_positive": 6.58,
+      "prob_negative": 93.42,
+      "correct": true
+    },
+    {
+      "clean_text": "bagus",
+      "actual": "Positive",
+      "predicted": "Positive",
+      "prob_positive": 86.98,
+      "prob_negative": 13.02,
+      "correct": true
+    },
+    {
+      "clean_text": "gadi disetujui wkwk edit jadi bintang 1",
+      "actual": "Negative",
+      "predicted": "Negative",
+      "prob_positive": 25.97,
+      "prob_negative": 74.03,
+      "correct": true
+    },
+    {
+      "clean_text": "aplikasi apa ini belum jatuh tempo sudah mengancam tidak banget",
+      "actual": "Negative",
+      "predicted": "Negative",
+      "prob_positive": 1.23,
+      "prob_negative": 98.77,
+      "correct": true
+    }
+  ]
+}
